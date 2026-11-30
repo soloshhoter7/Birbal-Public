@@ -13,6 +13,12 @@ sensitive data on the Mac, and measures its own reliability every day.
 
 **▶ [Watch the 90-second demo](video/birbal-showcase.mp4)**
 
+
+
+https://github.com/user-attachments/assets/e87c26b3-f48b-4df4-8438-5a100ea589ea
+
+
+
 <p align="center">
   <img src="docs/screenshots/02-today.png" width="200" alt="Today screen" />
   <img src="docs/screenshots/03-ask-action-plan.png" width="200" alt="Ask screen with an action plan" />
