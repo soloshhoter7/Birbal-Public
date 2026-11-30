@@ -2,6 +2,10 @@
 
 **A personal AI agent that lives on your Mac and gets real things done on real websites and apps, always stopping before it pays, sends or deletes anything.**
 
+https://github.com/user-attachments/assets/e87c26b3-f48b-4df4-8438-5a100ea589ea
+
+<sub>90-second demo · <a href="video/birbal-showcase.mp4">full-quality 1080p version</a></sub>
+
 Everyday life admin is spread across dozens of sites and apps: groceries, cabs, tickets, flight prices, bank alerts,
 job outreach, sign-in codes. Each one is small, but together they eat hours. General "computer-use" agents are too
 slow and too careless to trust with your accounts and money. Birbal is a single-user agent built to be trusted with
@@ -10,14 +14,6 @@ sensitive data on the Mac, and measures its own reliability every day.
 
 > This is a showcase of a private project. The source code is not public; the numbers below were measured from the
 > repository with the commands in [`docs/stats.md`](docs/stats.md).
-
-**▶ [Watch the 90-second demo](video/birbal-showcase.mp4)**
-
-
-
-https://github.com/user-attachments/assets/e87c26b3-f48b-4df4-8438-5a100ea589ea
-
-
 
 <p align="center">
   <img src="docs/screenshots/02-today.png" width="200" alt="Today screen" />
